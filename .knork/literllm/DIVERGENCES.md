@@ -9,7 +9,7 @@
   import cost are.
 - Paths: src/literllm/providers/**
 - Test: tests/test_surface.py::test_other_providers_are_refused_before_any_request
-- Checked: c2534a8c84e3
+- Checked: 1cb70c29e743
 
 ## D2 (design): OpenAI over httpx, not the openai SDK
 - Stance: keep
@@ -18,7 +18,7 @@
   `x-stainless-*` headers and never retries.
 - Paths: src/literllm/providers/openai.py, src/literllm/_http.py
 - Test: tests/test_http.py::test_status_mapping_sends_once
-- Checked: c2534a8c84e3
+- Checked: 1cb70c29e743
 
 ## D3 (design): own exception classes under litellm's names
 - Stance: keep
@@ -27,7 +27,7 @@
   the openai SDK's exceptions, which literllm does not install.
 - Paths: src/literllm/exceptions.py
 - Test: tests/differential/test_chat.py::test_c12_status
-- Checked: e4e79adc5f08
+- Checked: 1cb70c29e743
 
 ## D4 (design): response objects are plain classes
 - Stance: keep
@@ -36,7 +36,7 @@
   objects) as on litellm's pydantic models, without pydantic.
 - Paths: src/literllm/types.py
 - Test: tests/test_types.py::test_model_response_from_dicts
-- Checked: c2534a8c84e3
+- Checked: 1cb70c29e743
 
 ## D5 (fix): nothing over the network at import
 - Stance: keep
@@ -45,7 +45,7 @@
   bundles the map filtered to four providers and reads it on first use.
 - Paths: src/literllm/_models.py, src/literllm/model_prices.json
 - Test: tests/test_surface.py::test_import_loads_no_provider_code_or_price_map
-- Checked: c2534a8c84e3
+- Checked: 1cb70c29e743
 
 ## D6 (omit): a fixed keyword list
 - Stance: keep
@@ -54,7 +54,7 @@
   request body, no `drop_params`, `num_retries`, `fallbacks` or `mock_response`.
 - Paths: src/literllm/chat.py
 - Test: tests/test_surface.py::test_completion_refuses_keywords_outside_the_list
-- Checked: c2534a8c84e3
+- Checked: 1cb70c29e743
 
 ## D7 (omit): one callbacks list, four hooks, PostHog only
 - Stance: keep
@@ -63,7 +63,7 @@
   or `failure_callback` lists, no per-request credentials, no other vendor logger.
 - Paths: src/literllm/_callbacks.py, src/literllm/integrations/**
 - Test: tests/differential/test_callbacks.py::test_k4_posthog
-- Checked: e4e79adc5f08
+- Checked: 1cb70c29e743
 
 ## D8 (design): get_supported_openai_params lists what literllm maps
 - Stance: keep
@@ -72,7 +72,7 @@
   litellm lists it.
 - Paths: src/literllm/_models.py
 - Test: tests/differential/test_pricing_limits.py::test_l2_supported_params_chat
-- Checked: c2534a8c84e3
+- Checked: 1cb70c29e743
 
 ## D9 (fix): an unmapped model costs None, not the reply model's price
 - Stance: keep
@@ -83,7 +83,7 @@
   when that model is not in the price map.
 - Paths: src/literllm/cost.py
 - Test: tests/differential/test_chat.py::test_c19_unmapped_model
-- Checked: e4e79adc5f08
+- Checked: 1cb70c29e743
 
 ## D10 (design): a missing key raises AuthenticationError before any request
 - Stance: keep
@@ -93,7 +93,7 @@
   AuthenticationError (401) naming the environment variable, for every provider.
 - Paths: src/literllm/providers/__init__.py
 - Test: tests/differential/test_chat.py::test_c20_missing_key
-- Checked: e4e79adc5f08
+- Checked: 1cb70c29e743
 
 ## D11 (omit): no llm_api_timing_windows property in PostHog events
 - Stance: undecided
@@ -105,7 +105,7 @@
   so its events lack that property; everything else in the batch body matches.
 - Paths: src/literllm/integrations/posthog.py
 - Test: tests/differential/test_callbacks.py::test_k4_posthog
-- Checked: e4e79adc5f08
+- Checked: 1cb70c29e743
 
 ## D12 (fix): transcription errors map to litellm's exception classes
 - Stance: undecided
@@ -118,7 +118,7 @@
   set.
 - Paths: src/literllm/audio.py, src/literllm/providers/deepgram.py, src/literllm/_http.py
 - Test: tests/differential/test_stt.py::test_s6_status
-- Checked: e4e79adc5f08
+- Checked: 1cb70c29e743
 
 ## D13 (fix): an unreachable server raises APIConnectionError on every provider
 - Stance: undecided
@@ -128,7 +128,7 @@
   (status 500) for OpenAI and Anthropic. literllm raises APIConnectionError, as it does for Gemini.
 - Paths: src/literllm/_http.py
 - Test: tests/differential/test_chat.py::test_c13_timeout_and_connection
-- Checked: e4e79adc5f08
+- Checked: 1cb70c29e743
 
 ## D14 (omit): no tokenizer; counts the provider did not report are not estimated
 - Stance: keep
@@ -139,7 +139,7 @@
   literllm reports what the provider sent: 0 or None where it sent nothing.
 - Paths: src/literllm/_stream.py, src/literllm/providers/**
 - Test: none: no estimate is made
-- Checked: c2534a8c84e3
+- Checked: 1cb70c29e743
 
 ## D15 (design): a mid-stream provider error raises the mapped class
 - Stance: undecided
@@ -150,7 +150,7 @@
   the class the error maps to (InternalServerError, RateLimitError...) with the provider's name.
 - Paths: src/literllm/providers/anthropic.py, src/literllm/providers/gemini.py
 - Test: none: no corpus case streams an error event
-- Checked: c2534a8c84e3
+- Checked: 1cb70c29e743
 
 ## D16 (omit): media URLs litellm would download are refused
 - Stance: keep
@@ -166,7 +166,7 @@
 - Revisit: a caller needs remote media without inlining it themselves.
 - Paths: src/literllm/providers/anthropic.py, src/literllm/providers/openai.py, src/literllm/providers/gemini.py
 - Test: tests/differential/test_media_urls.py::test_url_litellm_downloads_is_refused
-- Checked: c2534a8c84e3
+- Checked: 1cb70c29e743
 
 ## D17 (omit): one request per image call; Gemini n > 1 is refused
 - Stance: undecided
@@ -176,7 +176,7 @@
   replies. literllm raises UnsupportedParamsError for `n` > 1 on Gemini image models.
 - Paths: src/literllm/providers/gemini.py
 - Test: none: no corpus case asks for n > 1
-- Checked: c2534a8c84e3
+- Checked: 1cb70c29e743
 
 ## D18 (omit): no request-time pricing
 - Stance: undecided
@@ -186,7 +186,7 @@
   time (`response_time_ms`). literllm does not time requests for pricing and bills 0.
 - Paths: src/literllm/cost.py
 - Test: none: no request time is measured
-- Checked: e4e79adc5f08
+- Checked: 1cb70c29e743
 
 ## D19 (fix): the requested model is priced, not the reply's model
 - Stance: undecided
@@ -196,7 +196,7 @@
   reply's model; literllm prices the model the caller asked for.
 - Paths: src/literllm/cost.py
 - Test: none: no corpus case returns a different priced model
-- Checked: e4e79adc5f08
+- Checked: 1cb70c29e743
 
 ## D20 (omit): no Gemini long-decode continuation
 - Stance: undecided
@@ -206,7 +206,7 @@
   first hop as Gemini sent it.
 - Paths: src/literllm/providers/gemini.py
 - Test: none: no continuation request is sent
-- Checked: c2534a8c84e3
+- Checked: 1cb70c29e743
 
 ## D21 (fix): a Gemini function call without args is sent back as null arguments
 - Stance: undecided
@@ -215,7 +215,7 @@
   the reply. literllm returns the tool call with arguments `"null"`.
 - Paths: src/literllm/providers/gemini.py
 - Test: none: no corpus case sends a function call without args
-- Checked: c2534a8c84e3
+- Checked: 1cb70c29e743
 
 ## D22 (omit): no off-peak or tiered_pricing price rules
 - Stance: keep
@@ -225,4 +225,4 @@
   standard rates.
 - Paths: src/literllm/cost.py
 - Test: none: no bundled row uses the rules
-- Checked: 20b07ac8e02a
+- Checked: 1cb70c29e743
