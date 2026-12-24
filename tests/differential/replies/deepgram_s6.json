@@ -1,0 +1,18 @@
+{
+  "_source": "https://developers.deepgram.com/docs/errors",
+  "401": {
+    "err_code": "INVALID_AUTH",
+    "err_msg": "Invalid credentials.",
+    "request_id": "uuid"
+  },
+  "429": {
+    "err_code": "TOO_MANY_REQUESTS",
+    "err_msg": "Too many requests. Please try again later",
+    "request_id": "uuid"
+  },
+  "503": {
+    "error_code": "Service Unavailable",
+    "err_msg": "Please try again later",
+    "request_id": "[unique_request_id]"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "_source": "tests/unit/llms/openai/transcriptions/test_gpt_transcribe.py::test_whisper_stream_request_answered_with_json_keeps_the_unstreamed_response_shape",
+  "task": "transcribe",
+  "language": "english",
+  "duration": 1.0,
+  "text": "hello world",
+  "usage": {
+    "type": "duration",
+    "seconds": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "_source": "tests/unit/llms/openai/test_openai.py::test_acompletion_returns_json_reply_over_injected_transport (model set to the case's model; finish_reason length, OpenAI's max-token stop reason per https://platform.openai.com/docs/api-reference/chat/object)",
+  "id": "chatcmpl-smoke",
+  "object": "chat.completion",
+  "created": 0,
+  "model": "gpt-4o-mini",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "smoke"
+      },
+      "finish_reason": "length"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 10,
+    "completion_tokens": 5,
+    "total_tokens": 15
+  }
+}

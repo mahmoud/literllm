@@ -1,0 +1,67 @@
+{
+  "_source": "400: tests/unit/llms/openai/test_openai_authentication_error.py::test_openai_invalid_role_error_preserves_provider_fields; 401: tests/unit/llms/openai/test_openai_authentication_error.py::test_openai_401_maps_to_authentication_error; 403, 404: tests/unit/llms/openai/test_openai.py::test_mapped_error_keeps_the_upstream_body_without_the_provider_credentials (_REFUSAL_BODY); 408: same test (_GATEWAY_TIMEOUT_BODY); 429, 500, 503: tests/unit/llms/openai/test_openai.py::test_retryable_error_keeps_the_decoded_upstream_body_and_its_headers (_UPSTREAM_SERVER_ERROR_BODY)",
+  "400": {
+    "error": {
+      "message": "Invalid value: 'usera'. Supported values are: 'system', 'assistant', 'user'.",
+      "type": "invalid_request_error",
+      "param": "messages[0].role",
+      "code": "invalid_value"
+    }
+  },
+  "401": {
+    "error": {
+      "message": "Incorrect API key provided",
+      "type": "invalid_request_error",
+      "param": null,
+      "code": "invalid_api_key"
+    }
+  },
+  "403": {
+    "error": {
+      "message": "upstream refused",
+      "type": "upstream_refusal",
+      "param": null,
+      "code": null
+    }
+  },
+  "404": {
+    "error": {
+      "message": "upstream refused",
+      "type": "upstream_refusal",
+      "param": null,
+      "code": null
+    }
+  },
+  "408": {
+    "error": {
+      "message": "litellm.Timeout: APITimeoutError - Request timed out.",
+      "type": "invalid_request_error",
+      "param": null,
+      "code": "408"
+    }
+  },
+  "429": {
+    "error": {
+      "message": "The server had an error while processing your request.",
+      "type": "server_error",
+      "param": null,
+      "code": null
+    }
+  },
+  "500": {
+    "error": {
+      "message": "The server had an error while processing your request.",
+      "type": "server_error",
+      "param": null,
+      "code": null
+    }
+  },
+  "503": {
+    "error": {
+      "message": "The server had an error while processing your request.",
+      "type": "server_error",
+      "param": null,
+      "code": null
+    }
+  }
+}

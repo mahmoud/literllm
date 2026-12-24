@@ -1,0 +1,18 @@
+{
+  "_source": "tests/unit/llms/anthropic/chat/test_anthropic_chat_transformation.py::test_transform_parsed_response_no_reverse_map_is_noop (model set to the requested model so both libraries price the same map entry, D9)",
+  "id": "msg_x",
+  "model": "claude-haiku-4-5",
+  "stop_reason": "tool_use",
+  "usage": {
+    "input_tokens": 1,
+    "output_tokens": 1
+  },
+  "content": [
+    {
+      "type": "tool_use",
+      "id": "toolu_1",
+      "name": "plain_tool",
+      "input": {}
+    }
+  ]
+}

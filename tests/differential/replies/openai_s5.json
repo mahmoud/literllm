@@ -1,0 +1,10 @@
+{
+  "_source": "tests/unit/llms/openai/transcriptions/test_gpt_transcribe.py::test_atranscription_stream_preserves_duration_for_callback_cost (transcript.text.done event body, without its event type)",
+  "text": "hello world",
+  "usage": {
+    "type": "tokens",
+    "input_tokens": 10,
+    "output_tokens": 2,
+    "total_tokens": 12
+  }
+}

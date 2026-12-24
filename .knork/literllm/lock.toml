@@ -1,0 +1,38 @@
+# Written by `knork lock bump`. Do not edit by hand.
+
+[upstream.anthropic-api]
+pin = ""
+pin_tag = ""
+pin_date = ""
+synced_at = "2026-12-18"
+
+[upstream.deepgram-api]
+pin = ""
+pin_tag = ""
+pin_date = ""
+synced_at = "2026-12-18"
+
+[upstream.gemini-api]
+pin = ""
+pin_tag = ""
+pin_date = ""
+synced_at = "2026-12-18"
+
+[upstream.litellm]
+pin = "a6bac0cd02848d38d8f936271e6a6aa2810706ff"
+pin_tag = "v1.113.3"
+pin_date = "2026-12-11"
+synced_at = "2026-12-18"
+
+[upstream.openai-api]
+pin = ""
+pin_tag = ""
+pin_date = ""
+synced_at = "2026-12-18"
+
+[[data]]
+upstream = "litellm"
+path = "model_prices_and_context_window.json"
+local = "data/model_prices_and_context_window.json"
+sha256 = "0fa51c3ae9d898aa0b4504aa379590a2306e26bc36e059be154ffb8608ca842c"
+commit = "a6bac0cd02848d38d8f936271e6a6aa2810706ff"

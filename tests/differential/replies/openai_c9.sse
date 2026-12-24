@@ -1,0 +1,6 @@
+# _source: tests/unit/llms/openai/test_openai.py::test_acompletion_streams_tool_call_arguments_over_injected_transport (model set to the case's model); usage chunk from test_acompletion_streams_text_deltas_over_injected_transport, sent because the case asks stream_options include_usage (https://platform.openai.com/docs/api-reference/chat/create#chat-create-stream_options)
+{"id": "chatcmpl-smoke", "object": "chat.completion.chunk", "created": 0, "model": "gpt-4o-mini", "choices": [{"index": 0, "delta": {"tool_calls": [{"index": 0, "id": "call-1", "type": "function", "function": {"name": "get_weather", "arguments": ""}}]}, "finish_reason": null}]}
+{"id": "chatcmpl-smoke", "object": "chat.completion.chunk", "created": 0, "model": "gpt-4o-mini", "choices": [{"index": 0, "delta": {"tool_calls": [{"index": 0, "function": {"arguments": "{\"city\":"}}]}, "finish_reason": null}]}
+{"id": "chatcmpl-smoke", "object": "chat.completion.chunk", "created": 0, "model": "gpt-4o-mini", "choices": [{"index": 0, "delta": {"tool_calls": [{"index": 0, "function": {"arguments": "\"Paris\"}"}}]}, "finish_reason": "tool_calls"}]}
+{"id": "chatcmpl-smoke", "object": "chat.completion.chunk", "created": 0, "model": "gpt-4o-mini", "choices": [], "usage": {"prompt_tokens": 10, "completion_tokens": 5, "total_tokens": 15}}
+[DONE]

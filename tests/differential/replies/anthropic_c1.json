@@ -1,0 +1,19 @@
+{
+  "_source": "tests/unit/llms/anthropic/chat/test_anthropic_chat_handler.py::test_anthropic_tool_history_without_tools_injects_a_dummy_tool",
+  "id": "msg_tool_history",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-haiku-4-5-20251001",
+  "content": [
+    {
+      "type": "text",
+      "text": "San Francisco is 72 degrees"
+    }
+  ],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": {
+    "input_tokens": 4,
+    "output_tokens": 6
+  }
+}

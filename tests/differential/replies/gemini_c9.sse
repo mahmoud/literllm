@@ -1,0 +1,3 @@
+# _source: tests/unit/llms/gemini/test_gemini_streaming.py::test_async_gemini_streaming_tool_call_arguments_are_valid
+{"candidates": [{"content": {"parts": [{"functionCall": {"name": "generate_series_of_questions", "args": {"questions": ["What is a bridge?", "How is it designed?", "How is it built?"]}}}], "role": "model"}, "index": 0}], "usageMetadata": {"promptTokenCount": 5, "candidatesTokenCount": 7, "totalTokenCount": 12}}
+{"candidates": [{"content": {"parts": [], "role": "model"}, "finishReason": "STOP", "index": 0}], "usageMetadata": {"promptTokenCount": 5, "candidatesTokenCount": 7, "totalTokenCount": 12}}

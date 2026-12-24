@@ -1,0 +1,25 @@
+{
+  "_source": "tests/unit/llms/openai/test_openai.py::test_acompletion_returns_prompt_cache_details_over_injected_transport (model set to the case's model)",
+  "id": "chatcmpl-cache",
+  "object": "chat.completion",
+  "created": 0,
+  "model": "gpt-5-mini",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "cached reply"
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 12,
+    "completion_tokens": 4,
+    "total_tokens": 16,
+    "prompt_tokens_details": {
+      "cached_tokens": 7
+    }
+  }
+}

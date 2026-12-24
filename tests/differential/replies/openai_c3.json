@@ -1,0 +1,32 @@
+{
+  "_source": "tests/unit/llms/openai/test_openai.py::test_openai_tool_calling_sends_schema_and_parses_function_call (model and function set to the case's)",
+  "id": "chatcmpl-tool-call",
+  "object": "chat.completion",
+  "created": 0,
+  "model": "gpt-4o-mini",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "id": "call-tsla",
+            "type": "function",
+            "function": {
+              "name": "get_weather",
+              "arguments": "{\"city\":\"Paris\"}"
+            }
+          }
+        ]
+      },
+      "finish_reason": "tool_calls"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 8,
+    "completion_tokens": 3,
+    "total_tokens": 11
+  }
+}

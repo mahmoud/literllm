@@ -1,0 +1,67 @@
+{
+  "_source": "https://platform.claude.com/docs/en/api/errors (error shape and the type per status; 408 takes invalid_request_error, which the page says covers unlisted 4XX; 503 takes api_error)",
+  "400": {
+    "type": "error",
+    "error": {
+      "type": "invalid_request_error",
+      "message": "There's an issue with the format or content of your request."
+    },
+    "request_id": "req_011CSHoEeqs5C35K2UUqR7Fy"
+  },
+  "401": {
+    "type": "error",
+    "error": {
+      "type": "authentication_error",
+      "message": "There's an issue with your API key."
+    },
+    "request_id": "req_011CSHoEeqs5C35K2UUqR7Fy"
+  },
+  "403": {
+    "type": "error",
+    "error": {
+      "type": "permission_error",
+      "message": "Your API key does not have permission to use the specified resource."
+    },
+    "request_id": "req_011CSHoEeqs5C35K2UUqR7Fy"
+  },
+  "404": {
+    "type": "error",
+    "error": {
+      "type": "not_found_error",
+      "message": "The requested resource could not be found."
+    },
+    "request_id": "req_011CSHoEeqs5C35K2UUqR7Fy"
+  },
+  "408": {
+    "type": "error",
+    "error": {
+      "type": "invalid_request_error",
+      "message": "There's an issue with the format or content of your request."
+    },
+    "request_id": "req_011CSHoEeqs5C35K2UUqR7Fy"
+  },
+  "429": {
+    "type": "error",
+    "error": {
+      "type": "rate_limit_error",
+      "message": "Your account has hit a rate limit."
+    },
+    "request_id": "req_011CSHoEeqs5C35K2UUqR7Fy"
+  },
+  "500": {
+    "type": "error",
+    "error": {
+      "type": "api_error",
+      "message": "An unexpected error has occurred internal to Anthropic's systems."
+    },
+    "request_id": "req_011CSHoEeqs5C35K2UUqR7Fy"
+  },
+  "503": {
+    "type": "error",
+    "error": {
+      "type": "api_error",
+      "message": "An unexpected error has occurred internal to Anthropic's systems."
+    },
+    "request_id": "req_011CSHoEeqs5C35K2UUqR7Fy"
+  }
+}

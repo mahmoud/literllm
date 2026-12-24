@@ -1,0 +1,13 @@
+{
+  "_source": "tests/unit/llms/openai/image_generation/test_gpt_transformation.py::test_transform_image_generation_response_keeps_provider_echo",
+  "created": 1788457009,
+  "data": [
+    {
+      "b64_json": "/9j/4AAQSkZJRg=="
+    }
+  ],
+  "output_format": "jpeg",
+  "background": "opaque",
+  "quality": "low",
+  "size": "1024x1024"
+}

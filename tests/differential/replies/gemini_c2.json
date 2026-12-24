@@ -1,0 +1,51 @@
+{
+  "_source": "tests/unit/llms/vertex_ai/gemini/test_vertex_and_google_ai_studio_gemini.py::vertex_httpx_mock_post_valid_response",
+  "candidates": [
+    {
+      "content": {
+        "role": "model",
+        "parts": [
+          {
+            "text": "{\n                            \"recipes\": [\n                                {\"recipe_name\": \"Chocolate Chip Cookies\"},\n                                {\"recipe_name\": \"Oatmeal Raisin Cookies\"},\n                                {\"recipe_name\": \"Peanut Butter Cookies\"},\n                                {\"recipe_name\": \"Sugar Cookies\"},\n                                {\"recipe_name\": \"Snickerdoodles\"}\n                            ]\n                            }"
+          }
+        ]
+      },
+      "finishReason": "STOP",
+      "safetyRatings": [
+        {
+          "category": "HARM_CATEGORY_HATE_SPEECH",
+          "probability": "NEGLIGIBLE",
+          "probabilityScore": 0.09790669,
+          "severity": "HARM_SEVERITY_NEGLIGIBLE",
+          "severityScore": 0.11736965
+        },
+        {
+          "category": "HARM_CATEGORY_DANGEROUS_CONTENT",
+          "probability": "NEGLIGIBLE",
+          "probabilityScore": 0.1261379,
+          "severity": "HARM_SEVERITY_NEGLIGIBLE",
+          "severityScore": 0.08601588
+        },
+        {
+          "category": "HARM_CATEGORY_HARASSMENT",
+          "probability": "NEGLIGIBLE",
+          "probabilityScore": 0.083441176,
+          "severity": "HARM_SEVERITY_NEGLIGIBLE",
+          "severityScore": 0.0355444
+        },
+        {
+          "category": "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+          "probability": "NEGLIGIBLE",
+          "probabilityScore": 0.071981624,
+          "severity": "HARM_SEVERITY_NEGLIGIBLE",
+          "severityScore": 0.08108212
+        }
+      ]
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 60,
+    "candidatesTokenCount": 55,
+    "totalTokenCount": 115
+  }
+}

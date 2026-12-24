@@ -1,0 +1,20 @@
+{
+  "_source": "tests/unit/llms/vertex_ai/gemini/test_vertex_and_google_ai_studio_gemini.py::test_streaming_chunk_includes_reasoning_tokens",
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Hello"
+          }
+        ]
+      }
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 5,
+    "candidatesTokenCount": 7,
+    "totalTokenCount": 12,
+    "thoughtsTokenCount": 3
+  }
+}

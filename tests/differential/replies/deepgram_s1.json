@@ -1,0 +1,64 @@
+{
+  "_source": "tests/unit/llms/deepgram/test_deepgram_mock_transcription.py::mock_deepgram_response",
+  "metadata": {
+    "transaction_key": "deprecated",
+    "request_id": "test-request-id",
+    "sha256": "test-sha",
+    "created": "2024-01-01T00:00:00.000Z",
+    "duration": 10.5,
+    "channels": 1,
+    "models": [
+      "nova-2"
+    ]
+  },
+  "results": {
+    "channels": [
+      {
+        "alternatives": [
+          {
+            "transcript": "Hello, this is a test transcription.",
+            "confidence": 0.99,
+            "words": [
+              {
+                "word": "Hello",
+                "start": 0.0,
+                "end": 0.5,
+                "confidence": 0.99
+              },
+              {
+                "word": "this",
+                "start": 0.6,
+                "end": 0.8,
+                "confidence": 0.98
+              },
+              {
+                "word": "is",
+                "start": 0.9,
+                "end": 1.1,
+                "confidence": 0.97
+              },
+              {
+                "word": "a",
+                "start": 1.2,
+                "end": 1.3,
+                "confidence": 0.96
+              },
+              {
+                "word": "test",
+                "start": 1.4,
+                "end": 1.8,
+                "confidence": 0.95
+              },
+              {
+                "word": "transcription",
+                "start": 1.9,
+                "end": 2.8,
+                "confidence": 0.94
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

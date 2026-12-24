@@ -1,0 +1,238 @@
+{
+  "schema": 1,
+  "runs": [
+    {
+      "date": "2026-12-18",
+      "upstream": {
+        "import_ms": 1195.7,
+        "import_rss_mb": 236,
+        "modules_loaded": 3209,
+        "installed_mb": 237.1,
+        "exclusive_deps": 56
+      },
+      "derived": {
+        "import_ms": null,
+        "import_rss_mb": null,
+        "modules_loaded": null,
+        "installed_mb": null,
+        "exclusive_deps": null
+      },
+      "errors": {
+        "derived.import_ms": "[[measure]] import_ms: derived failed (exit 1): `python3 .knork/literllm/tools/measure.py import_ms literllm --python \"$(sh .knork/literllm/tools/venv.sh derived)\"`",
+        "derived.import_rss_mb": "[[measure]] import_rss_mb: derived failed (exit 1): `python3 .knork/literllm/tools/measure.py import_rss_mb literllm --python \"$(sh .knork/literllm/tools/venv.sh derived)\"`",
+        "derived.modules_loaded": "[[measure]] modules_loaded: derived failed (exit 1): `python3 .knork/literllm/tools/measure.py modules_loaded literllm --python \"$(sh .knork/literllm/tools/venv.sh derived)\"`",
+        "derived.installed_mb": "[[measure]] installed_mb: derived failed (exit 1): `python3 .knork/literllm/tools/measure.py installed_mb literllm --python \"$(sh .knork/literllm/tools/venv.sh derived)\"`",
+        "derived.exclusive_deps": "[[measure]] exclusive_deps: derived failed (exit 1): `python3 .knork/literllm/tools/measure.py exclusive_deps literllm --python \"$(sh .knork/literllm/tools/venv.sh derived)\"`"
+      },
+      "ratios": {
+        "import_ms": null,
+        "import_rss_mb": null,
+        "modules_loaded": null,
+        "installed_mb": null,
+        "exclusive_deps": null
+      },
+      "targets": [
+        {
+          "metric": "installed_mb",
+          "max_ratio": 0.05,
+          "ratio": null,
+          "ok": null
+        },
+        {
+          "metric": "import_ms",
+          "max_ratio": 0.25,
+          "ratio": null,
+          "ok": null
+        },
+        {
+          "metric": "import_rss_mb",
+          "max_ratio": 0.35,
+          "ratio": null,
+          "ok": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "upstream": {
+        "import_ms": 1210.5,
+        "import_rss_mb": 236.1,
+        "modules_loaded": 3209,
+        "installed_mb": 237.1,
+        "exclusive_deps": 56
+      },
+      "derived": {
+        "import_ms": 1,
+        "import_rss_mb": 0.4,
+        "modules_loaded": 7,
+        "installed_mb": 2.7,
+        "exclusive_deps": 7
+      },
+      "errors": {},
+      "ratios": {
+        "import_ms": 0.001,
+        "import_rss_mb": 0.002,
+        "modules_loaded": 0.002,
+        "installed_mb": 0.011,
+        "exclusive_deps": 0.125
+      },
+      "targets": [
+        {
+          "metric": "installed_mb",
+          "max_ratio": 0.05,
+          "ratio": 0.011,
+          "ok": true
+        },
+        {
+          "metric": "import_ms",
+          "max_ratio": 0.25,
+          "ratio": 0.001,
+          "ok": true
+        },
+        {
+          "metric": "import_rss_mb",
+          "max_ratio": 0.35,
+          "ratio": 0.002,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "upstream": {
+        "import_ms": 1202.8,
+        "import_rss_mb": 236.1,
+        "modules_loaded": 3209,
+        "installed_mb": 237.1,
+        "exclusive_deps": 56
+      },
+      "derived": {
+        "import_ms": 0.8,
+        "import_rss_mb": 0.4,
+        "modules_loaded": 7,
+        "installed_mb": 2.7,
+        "exclusive_deps": 7
+      },
+      "errors": {},
+      "ratios": {
+        "import_ms": 0.001,
+        "import_rss_mb": 0.002,
+        "modules_loaded": 0.002,
+        "installed_mb": 0.011,
+        "exclusive_deps": 0.125
+      },
+      "targets": [
+        {
+          "metric": "installed_mb",
+          "max_ratio": 0.05,
+          "ratio": 0.011,
+          "ok": true
+        },
+        {
+          "metric": "import_ms",
+          "max_ratio": 0.25,
+          "ratio": 0.001,
+          "ok": true
+        },
+        {
+          "metric": "import_rss_mb",
+          "max_ratio": 0.35,
+          "ratio": 0.002,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "commit": "1cdac80e5a85",
+      "upstream": {
+        "import_ms": 2544.8,
+        "import_rss_mb": 234.1,
+        "modules_loaded": 3209,
+        "installed_mb": 237.1,
+        "exclusive_deps": 56
+      },
+      "derived": {
+        "import_ms": 1.6,
+        "import_rss_mb": 0.4,
+        "modules_loaded": 7,
+        "installed_mb": 2.7,
+        "exclusive_deps": 7
+      },
+      "errors": {},
+      "ratios": {
+        "import_ms": 0.001,
+        "import_rss_mb": 0.002,
+        "modules_loaded": 0.002,
+        "installed_mb": 0.011,
+        "exclusive_deps": 0.125
+      },
+      "targets": [
+        {
+          "metric": "installed_mb",
+          "max_ratio": 0.05,
+          "ratio": 0.011,
+          "ok": true
+        },
+        {
+          "metric": "import_ms",
+          "max_ratio": 0.25,
+          "ratio": 0.001,
+          "ok": true
+        },
+        {
+          "metric": "import_rss_mb",
+          "max_ratio": 0.35,
+          "ratio": 0.002,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "commit": "7e1a3d5cd7df",
+      "upstream": {
+        "import_ms": 2149.6,
+        "import_rss_mb": 230.3,
+        "modules_loaded": 3209,
+        "installed_mb": 237.1,
+        "exclusive_deps": 56
+      },
+      "derived": {
+        "import_ms": 1.8,
+        "import_rss_mb": 0.4,
+        "modules_loaded": 7,
+        "installed_mb": 2.7,
+        "exclusive_deps": 7
+      },
+      "errors": {},
+      "ratios": {
+        "import_ms": 0.002,
+        "import_rss_mb": 0.002,
+        "modules_loaded": 0.002,
+        "installed_mb": 0.011,
+        "exclusive_deps": 0.125
+      },
+      "targets": [
+        {
+          "metric": "installed_mb",
+          "max_ratio": 0.05,
+          "ratio": 0.011,
+          "ok": true
+        },
+        {
+          "metric": "import_ms",
+          "max_ratio": 0.25,
+          "ratio": 0.002,
+          "ok": true
+        },
+        {
+          "metric": "import_rss_mb",
+          "max_ratio": 0.35,
+          "ratio": 0.002,
+          "ok": true
+        }
+      ]
+    }
+  ]
+}

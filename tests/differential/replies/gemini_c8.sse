@@ -1,0 +1,3 @@
+# _source: tests/unit/llms/vertex_ai/gemini/test_vertex_and_google_ai_studio_gemini.py::test_streaming_chunk_includes_reasoning_tokens (first chunk); tests/unit/llms/gemini/test_gemini_streaming.py::test_async_gemini_streaming_tool_call_arguments_are_valid (closing chunk)
+{"candidates": [{"content": {"parts": [{"text": "Hello"}]}}], "usageMetadata": {"promptTokenCount": 5, "candidatesTokenCount": 7, "totalTokenCount": 12, "thoughtsTokenCount": 3}}
+{"candidates": [{"content": {"parts": [], "role": "model"}, "finishReason": "STOP", "index": 0}], "usageMetadata": {"promptTokenCount": 5, "candidatesTokenCount": 7, "totalTokenCount": 12}}

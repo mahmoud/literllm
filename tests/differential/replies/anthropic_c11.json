@@ -1,0 +1,29 @@
+{
+  "_source": "tests/unit/llms/anthropic/chat/test_anthropic_chat_transformation.py::_parsed_choice (envelope), ::test_calculate_usage_prefers_provider_reported_thinking_tokens (content, usage), tests/unit/llms/anthropic/chat/test_anthropic_chat_handler.py::test_anthropic_stream_options_return_usage_after_the_finish_chunk (cache token counts) (model set to the requested model so both libraries price the same map entry, D9)",
+  "id": "msg_01XYZ",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-haiku-4-5",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "",
+      "signature": "sig"
+    },
+    {
+      "type": "text",
+      "text": "10"
+    }
+  ],
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "usage": {
+    "input_tokens": 32,
+    "output_tokens": 421,
+    "output_tokens_details": {
+      "thinking_tokens": 372
+    },
+    "cache_read_input_tokens": 12,
+    "cache_creation_input_tokens": 4
+  }
+}

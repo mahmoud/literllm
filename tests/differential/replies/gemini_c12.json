@@ -1,0 +1,59 @@
+{
+  "_source": "400: tests/unit/llms/gemini/test_gemini_common_utils.py; 429, 500: tests/unit/llms/vertex_ai/gemini/test_vertex_and_google_ai_studio_gemini.py::test_chunk_parser_raises_on_429_error_chunk, test_chunk_parser_raises_on_500_error_chunk; 503: tests/unit/llms/vertex_ai/gemini/test_long_decode.py; 401, 403, 404, 408: https://ai.google.dev/gemini-api/docs/troubleshooting (status and message per code); body shape https://cloud.google.com/apis/design/errors#http_mapping",
+  "400": {
+    "error": {
+      "code": 400,
+      "message": "Invalid function name",
+      "status": "INVALID_ARGUMENT"
+    }
+  },
+  "401": {
+    "error": {
+      "code": 401,
+      "message": "Request had invalid authentication credentials.",
+      "status": "UNAUTHENTICATED"
+    }
+  },
+  "403": {
+    "error": {
+      "code": 403,
+      "message": "Your API key doesn't have the required permissions.",
+      "status": "PERMISSION_DENIED"
+    }
+  },
+  "404": {
+    "error": {
+      "code": 404,
+      "message": "The requested resource wasn't found.",
+      "status": "NOT_FOUND"
+    }
+  },
+  "408": {
+    "error": {
+      "code": 408,
+      "message": "The service is unable to finish processing within the deadline.",
+      "status": "DEADLINE_EXCEEDED"
+    }
+  },
+  "429": {
+    "error": {
+      "code": 429,
+      "message": "Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.",
+      "status": "RESOURCE_EXHAUSTED"
+    }
+  },
+  "500": {
+    "error": {
+      "code": 500,
+      "message": "Internal error encountered.",
+      "status": "INTERNAL"
+    }
+  },
+  "503": {
+    "error": {
+      "code": 503,
+      "message": "The model is overloaded.",
+      "status": "UNAVAILABLE"
+    }
+  }
+}

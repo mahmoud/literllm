@@ -1,0 +1,43 @@
+{
+  "_source": "candidates: tests/unit/llms/vertex_ai/gemini/test_thought_signature_in_tool_call_id.py::_gemini_answer; usageMetadata: tests/unit/llms/vertex_ai/gemini/test_vertex_and_google_ai_studio_gemini.py::_gemini_usage_with_cached_audio(5)",
+  "candidates": [
+    {
+      "content": {
+        "role": "model",
+        "parts": [
+          {
+            "text": "Sunny"
+          }
+        ]
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 40,
+    "cachedContentTokenCount": 10,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 20
+      },
+      {
+        "modality": "AUDIO",
+        "tokenCount": 20
+      }
+    ],
+    "cacheTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 5
+      },
+      {
+        "modality": "AUDIO",
+        "tokenCount": 5
+      }
+    ],
+    "candidatesTokenCount": 7,
+    "totalTokenCount": 47
+  }
+}

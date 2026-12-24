@@ -1,0 +1,20 @@
+{
+  "_source": "tests/unit/llms/gemini/test_empty_image_response.py::test_answer_without_an_image_bills_its_tokens[text-only]",
+  "candidates": [
+    {
+      "finishReason": "STOP",
+      "content": {
+        "parts": [
+          {
+            "text": "a red dot"
+          }
+        ]
+      }
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 9,
+    "candidatesTokenCount": 7,
+    "totalTokenCount": 16
+  }
+}

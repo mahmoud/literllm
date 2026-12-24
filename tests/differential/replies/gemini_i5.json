@@ -1,0 +1,17 @@
+{
+  "_source": "same bodies as gemini_c12.json",
+  "400": {
+    "error": {
+      "code": 400,
+      "message": "Invalid function name",
+      "status": "INVALID_ARGUMENT"
+    }
+  },
+  "429": {
+    "error": {
+      "code": 429,
+      "message": "Resource exhausted. Please try again later. Please refer to https://cloud.google.com/vertex-ai/generative-ai/docs/error-code-429 for more details.",
+      "status": "RESOURCE_EXHAUSTED"
+    }
+  }
+}

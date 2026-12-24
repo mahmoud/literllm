@@ -1,0 +1,35 @@
+{
+  "_source": "tests/unit/llms/anthropic/chat/test_anthropic_chat_transformation.py::_parsed_choice (envelope), ::test_tool_use_turn_waiting_on_a_server_call_keeps_its_thinking_and_both_calls (_FETCH_AND_WEATHER_THINKING, _CHECKING_BOTH, _WEATHER_TOOL_USE), ::test_calculate_usage_provider_thinking_tokens_win_over_visible_reasoning_estimate (usage) (model set to the requested model so both libraries price the same map entry, D9)",
+  "id": "msg_01XYZ",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-haiku-4-5",
+  "content": [
+    {
+      "type": "thinking",
+      "thinking": "Fetch the page, then check the weather.",
+      "signature": "sig_fetch_weather"
+    },
+    {
+      "type": "text",
+      "text": "Checking both."
+    },
+    {
+      "type": "tool_use",
+      "id": "toolu_01Weather",
+      "name": "get_weather",
+      "input": {
+        "city": "Paris"
+      }
+    }
+  ],
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "usage": {
+    "input_tokens": 50,
+    "output_tokens": 811,
+    "output_tokens_details": {
+      "thinking_tokens": 747
+    }
+  }
+}

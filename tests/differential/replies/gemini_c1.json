@@ -1,0 +1,22 @@
+{
+  "_source": "tests/unit/llms/vertex_ai/gemini/test_thought_signature_in_tool_call_id.py::_gemini_answer",
+  "candidates": [
+    {
+      "content": {
+        "role": "model",
+        "parts": [
+          {
+            "text": "Sunny"
+          }
+        ]
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 9,
+    "candidatesTokenCount": 1,
+    "totalTokenCount": 10
+  }
+}

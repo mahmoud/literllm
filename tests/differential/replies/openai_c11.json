@@ -1,0 +1,46 @@
+{
+  "_source": "tests/unit/llms/openai/test_openai.py::_REASONING_TOOL_CALL_REPLY (used by test_azure_o_series_fake_stream_keeps_every_tool_call_and_token_detail; model set to the case's model)",
+  "id": "chatcmpl-fake-stream",
+  "object": "chat.completion",
+  "created": 0,
+  "model": "gpt-4o-mini",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "tool_calls",
+      "message": {
+        "role": "assistant",
+        "content": null,
+        "tool_calls": [
+          {
+            "id": "call_weather",
+            "type": "function",
+            "function": {
+              "name": "get_weather",
+              "arguments": "{\"city\": \"Paris\"}"
+            }
+          },
+          {
+            "id": "call_time",
+            "type": "function",
+            "function": {
+              "name": "get_time",
+              "arguments": "{\"city\": \"Paris\"}"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 85,
+    "completion_tokens": 1955,
+    "total_tokens": 2040,
+    "prompt_tokens_details": {
+      "cached_tokens": 64
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1920
+    }
+  }
+}

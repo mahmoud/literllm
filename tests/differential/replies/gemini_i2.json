@@ -1,0 +1,28 @@
+{
+  "_source": "tests/unit/llms/gemini/test_gemini_image_generation_transformation.py::test_gemini_image_generation_preserves_unspecified_output_modality",
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "inlineData": {
+              "mimeType": "image/png",
+              "data": "fake-image"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 35,
+    "candidatesTokenCount": 1716,
+    "totalTokenCount": 1751,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 35
+      }
+    ]
+  }
+}

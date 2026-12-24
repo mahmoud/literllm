@@ -1,0 +1,23 @@
+{
+  "_source": "tests/unit/llms/anthropic/chat/test_anthropic_chat_transformation.py::test_compaction_block_extraction (model set to the requested model so both libraries price the same map entry, D9)",
+  "id": "msg_compaction_test",
+  "type": "message",
+  "role": "assistant",
+  "model": "claude-haiku-4-5",
+  "content": [
+    {
+      "type": "compaction",
+      "content": "Summary of the conversation: The user requested help building a web scraper..."
+    },
+    {
+      "type": "text",
+      "text": "I don't have access to real-time data, so I can't provide the current weather in San Francisco."
+    }
+  ],
+  "stop_reason": "max_tokens",
+  "stop_sequence": null,
+  "usage": {
+    "input_tokens": 86,
+    "output_tokens": 100
+  }
+}

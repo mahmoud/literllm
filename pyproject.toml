@@ -1,0 +1,24 @@
+[project]
+name = "literllm"
+version = "2026.12.0"
+description = "litellm's API for OpenAI, Anthropic, Gemini and Deepgram, on httpx alone. A knork of litellm."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Mahmoud Hashemi", email = "mahmoud@hatnote.com"}]
+requires-python = ">=3.11"
+dependencies = ["httpx>=0.28,<1.0"]
+
+[build-system]
+requires = ["poetry-core>=2.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+packages = [{include = "literllm", from = "src"}]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+oracle = ["litellm==1.113.3"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

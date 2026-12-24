@@ -1,0 +1,5 @@
+# _source: tests/unit/llms/openai/test_openai.py::test_acompletion_streams_text_deltas_over_injected_transport (model set to the case's model)
+{"id": "chatcmpl-smoke", "object": "chat.completion.chunk", "created": 0, "model": "gpt-4o-mini", "choices": [{"index": 0, "delta": {"role": "assistant", "content": "Hel"}, "finish_reason": null}]}
+{"id": "chatcmpl-smoke", "object": "chat.completion.chunk", "created": 0, "model": "gpt-4o-mini", "choices": [{"index": 0, "delta": {"content": "lo"}, "finish_reason": "stop"}]}
+{"id": "chatcmpl-smoke", "object": "chat.completion.chunk", "created": 0, "model": "gpt-4o-mini", "choices": [], "usage": {"prompt_tokens": 10, "completion_tokens": 5, "total_tokens": 15}}
+[DONE]
