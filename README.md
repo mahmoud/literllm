@@ -1,5 +1,7 @@
 # literllm
 
+> **literllm is a demonstration of [knork](https://github.com/mahmoud/knork)**, a tool to fork, vendor, and agentically maintain a derived dependency. Read the post: [Don't just slopfork, knork!](https://sedimental.org/knork.html)
+>
 > **literllm is a [knork](https://github.com/mahmoud/knork) of [litellm](https://github.com/BerriAI/litellm)**: litellm's API for four providers (OpenAI, Anthropic, Gemini on Google AI Studio, and Deepgram) on httpx alone. It keeps trailing litellm: upstream changes are triaged on a schedule and every difference is recorded.
 > Differences from litellm: [`.knork/literllm/DIVERGENCES.md`](.knork/literllm/DIVERGENCES.md). Scope, policy and history: [`.knork/literllm/README.md`](.knork/literllm/README.md).
 > For agents: start at `.knork/literllm/README.md`; the file formats are specified at https://raw.githubusercontent.com/mahmoud/knork/master/docs/spec.md (sections "DIVERGENCES.md" and "README.md").
